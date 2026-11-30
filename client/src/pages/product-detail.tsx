@@ -650,6 +650,9 @@ export default function ProductDetail() {
                   {cartButtonLabel}
                 </Button>
               </div>
+              <p className="md:hidden mt-2 text-[10px] leading-relaxed text-muted-foreground" data-testid="text-product-shipping-mobile">
+                🕹️ Handmade · Ships in 7 days · $8.79 shipping
+              </p>
             </div>
 
             {hasMutipleFits && group && (
