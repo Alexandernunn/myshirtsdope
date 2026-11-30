@@ -462,6 +462,7 @@ function renderProductContent(product: Product): string {
                   ${sizeOptions ? `<section class="mb-6"><h2 class="font-pixel text-[9px] text-foreground mb-3">SELECT SIZE</h2><div class="flex flex-wrap gap-2">${sizeOptions}</div></section>` : ""}
                   ${colorOptions ? `<section class="mb-8"><h2 class="font-pixel text-[9px] text-foreground mb-3">SELECT COLOR</h2><div class="flex flex-wrap gap-2">${colorOptions}</div></section>` : ""}
                   <button type="button" class="w-full font-pixel text-[10px] bg-neon-blue border-neon-blue text-white py-6 rounded-md">ADD TO CART</button>
+                  <div class="text-center text-xs leading-relaxed text-muted-foreground mt-4"><p class="font-display text-sm">🕹️ Handmade</p><p>Ships within 7 days · $8.79 flat shipping</p></div>
                   <p class="font-display text-xs text-muted-foreground text-center mt-4">Secure checkout powered by Shopify</p>
                 </div>
               </article>

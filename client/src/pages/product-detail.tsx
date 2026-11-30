@@ -766,6 +766,11 @@ export default function ProductDetail() {
               {cartButtonLabel}
             </Button>
 
+            <div className="text-center text-xs leading-relaxed text-muted-foreground" data-testid="text-product-shipping">
+              <p className="font-display text-sm">🕹️ Handmade</p>
+              <p>Ships within 7 days · $8.79 flat shipping</p>
+            </div>
+
             <div className="hidden md:block">
               <details className="border border-card-border rounded-md overflow-hidden" data-testid="details-product-description-desktop">
                 <summary className="font-pixel text-[9px] text-neon-blue px-4 py-3 cursor-pointer select-none">
