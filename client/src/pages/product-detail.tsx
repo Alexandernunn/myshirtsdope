@@ -769,7 +769,7 @@ export default function ProductDetail() {
 
             <div className="text-center text-xs leading-relaxed text-muted-foreground" data-testid="text-product-shipping">
               <p className="font-display text-sm">🕹️ Handmade</p>
-              <p>Ships within 7 days · $8.79 flat shipping</p>
+              <p>$8.79 flat shipping</p>
             </div>
 
             <div className="hidden md:block">
